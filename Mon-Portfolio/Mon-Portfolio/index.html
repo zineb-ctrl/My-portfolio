@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr" dir="ltr" data-theme="majorelle">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--og-->
+  <title>Portfolio</title>
+  <meta name="description" content="">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Portfolio">
+  <!--/og-->
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="header" id="header">
+    <div class="wrap header__in">
+      <a class="brand" id="brand" href="#top"></a>
+      <nav class="nav" id="nav" aria-label="Navigation">
+        <ul id="navLinks"></ul>
+      </nav>
+      <div class="header__tools">
+        <div class="lang-menu">
+          <button type="button" class="lang-menu__btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-controls="langList"></button>
+          <ul class="lang-menu__list" id="langList" role="listbox" hidden></ul>
+        </div>
+        <a class="cv-btn" id="cvLink" href="#" download hidden></a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="heroTitle"></section>
+    <section class="sec" id="about" aria-labelledby="about-title"></section>
+    <section class="sec" id="languages" aria-labelledby="languages-title"></section>
+    <section class="sec" id="services" aria-labelledby="services-title"></section>
+    <section class="sec" id="work" aria-labelledby="work-title"></section>
+    <section class="sec" id="journey" aria-labelledby="journey-title"></section>
+    <section class="sec" id="certificates" aria-labelledby="certificates-title"></section>
+    <section class="contact-band" id="contact" aria-labelledby="contact-title"></section>
+  </main>
+
+  <dialog class="viewer" id="viewer" aria-labelledby="viewerTitle"></dialog>
+
+  <noscript><p style="padding:2rem">Ce site nécessite JavaScript. / This site requires JavaScript.</p></noscript>
+
+  <script src="data/portfolio.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/flags.js"></script>
+  <script src="js/social.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>

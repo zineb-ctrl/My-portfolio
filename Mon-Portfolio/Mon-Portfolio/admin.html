@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Tableau de bord du portfolio</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <a class="skip" href="#view">Aller au contenu</a>
+
+  <div class="shell">
+    <aside class="side" id="side" aria-label="Sections du portfolio">
+      <div class="side__brand">
+        <svg class="side__logo" viewBox="0 0 200 200" aria-hidden="true"><use href="#khatam"/></svg>
+        <div>
+          <p class="side__title">Portfolio</p>
+          <p class="side__sub">Tableau de bord</p>
+        </div>
+      </div>
+      <nav id="sideNav" class="side__nav"></nav>
+    </aside>
+    <div class="scrim" id="scrim" hidden></div>
+
+    <div class="main">
+      <header class="top">
+        <button class="top__menu" id="menuBtn" type="button" aria-controls="side" aria-expanded="false" aria-label="Ouvrir les sections">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="top__title">
+          <p class="top__eyebrow" id="pageEyebrow"></p>
+          <h1 id="pageTitle">Tableau de bord</h1>
+        </div>
+        <div class="top__tools">
+          <div class="edit-lang" role="group" aria-label="Langue dans laquelle vous rédigez" id="editLang">
+            <span class="edit-lang__label">Je rédige en</span>
+            <button type="button" data-lang="fr">FR<small class="edit-lang__pct"></small></button>
+            <button type="button" data-lang="en">EN<small class="edit-lang__pct"></small></button>
+            <button type="button" data-lang="ar" lang="ar">ع<small class="edit-lang__pct" lang="fr"></small></button>
+          </div>
+          <p class="save" id="saveStatus" role="status" aria-live="polite"></p>
+          <button class="btn btn--ghost" type="button" id="previewBtn">Aperçu</button>
+        </div>
+      </header>
+
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <dialog class="dlg" id="dlg"></dialog>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <input type="file" id="dirInput" webkitdirectory directory multiple hidden>
+  <input type="file" id="importInput" accept=".json,.js,application/json,text/javascript" hidden>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="khatam" fill="none" stroke="currentColor">
+        <rect x="45" y="45" width="110" height="110" vector-effect="non-scaling-stroke"/>
+        <rect x="45" y="45" width="110" height="110" transform="rotate(45 100 100)" vector-effect="non-scaling-stroke"/>
+        <rect x="70" y="70" width="60" height="60" vector-effect="non-scaling-stroke"/>
+        <rect x="70" y="70" width="60" height="60" transform="rotate(45 100 100)" vector-effect="non-scaling-stroke"/>
+        <circle cx="100" cy="100" r="96" vector-effect="non-scaling-stroke"/>
+        <circle cx="100" cy="100" r="14" vector-effect="non-scaling-stroke"/>
+      </g>
+    </defs>
+  </svg>
+
+  <noscript><p style="padding:2rem">Le tableau de bord nécessite JavaScript.</p></noscript>
+
+  <script src="data/portfolio.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/icon-catalog.js"></script>
+  <script src="js/flags.js"></script>
+  <script src="js/social.js"></script>
+  <script src="js/vendor/jszip.min.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
